@@ -1,0 +1,160 @@
+{
+  "source": "C:\\Users\\bomi\\OneDrive\\바탕 화면\\web-site\\dxfTopdf\\samples\\test.dxf",
+  "sheet_count": 25,
+  "INSERT": 759,
+  "ATTRIB_attached": 0,
+  "ATTRIB_copied": 0,
+  "entities_imported": 21437,
+  "per_sheet": {
+    "23": {
+      "INSERT": 22,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 7878
+    },
+    "24": {
+      "INSERT": 22,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 307
+    },
+    "16": {
+      "INSERT": 8,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 371
+    },
+    "15": {
+      "INSERT": 6,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 279
+    },
+    "1": {
+      "INSERT": 23,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 1112
+    },
+    "12": {
+      "INSERT": 1,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 13
+    },
+    "13": {
+      "INSERT": 1,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 3
+    },
+    "14": {
+      "INSERT": 1,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 121
+    },
+    "2": {
+      "INSERT": 23,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 1093
+    },
+    "3": {
+      "INSERT": 12,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 569
+    },
+    "4": {
+      "INSERT": 16,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 1033
+    },
+    "5": {
+      "INSERT": 11,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 2584
+    },
+    "6": {
+      "INSERT": 1,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 139
+    },
+    "7": {
+      "INSERT": 3,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 78
+    },
+    "8": {
+      "INSERT": 1,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 582
+    },
+    "9": {
+      "INSERT": 7,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 1153
+    },
+    "10": {
+      "INSERT": 8,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 1259
+    },
+    "11": {
+      "INSERT": 14,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 645
+    },
+    "22": {
+      "INSERT": 53,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 153
+    },
+    "17": {
+      "INSERT": 338,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 991
+    },
+    "25": {
+      "INSERT": 0,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 0
+    },
+    "18": {
+      "INSERT": 23,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 200
+    },
+    "19": {
+      "INSERT": 36,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 292
+    },
+    "20": {
+      "INSERT": 57,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 275
+    },
+    "21": {
+      "INSERT": 72,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 307
+    }
+  }
+}

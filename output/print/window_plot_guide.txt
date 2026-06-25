@@ -1,0 +1,194 @@
+DXF Window Plot Guide (Manual)
+============================================================
+Source DXF: C:\Users\bomi\OneDrive\바탕 화면\web-site\dxfTopdf\samples\test.dxf
+Plot device: DWG To PDF.pc3
+Paper size: A3 (landscape)
+Plot area: Window
+Fit to paper: True
+Center plot: True
+Lineweights: True
+
+For each sheet below:
+  1. Open the source DXF in AutoCAD / DWG TrueView
+  2. Plot → Window → pick lower-left and upper-right corners
+  3. Paper: A3, Landscape
+  4. Scale: Fit to paper
+  5. Center the plot
+  6. Plot to file (PDF)
+
+Sheet 01 (candidate #12)
+  PDF output: C:\Users\bomi\OneDrive\바탕 화면\web-site\dxfTopdf\output\print\test_sheet_01.pdf
+  Window lower-left:  x=-355795.6219, y=-137076.8657
+  Window upper-right: x=-271795.6219, y=-77676.8657
+  Size: 84000.00 x 59400.00
+  Plot rotation: 0 degrees
+
+Sheet 02 (candidate #13)
+  PDF output: C:\Users\bomi\OneDrive\바탕 화면\web-site\dxfTopdf\output\print\test_sheet_02.pdf
+  Window lower-left:  x=-271795.6219, y=-137076.8657
+  Window upper-right: x=-187795.6219, y=-77676.8657
+  Size: 84000.00 x 59400.00
+  Plot rotation: 0 degrees
+
+Sheet 03 (candidate #14)
+  PDF output: C:\Users\bomi\OneDrive\바탕 화면\web-site\dxfTopdf\output\print\test_sheet_03.pdf
+  Window lower-left:  x=-187795.6219, y=-137076.8657
+  Window upper-right: x=-103795.6219, y=-77676.8657
+  Size: 84000.00 x 59400.00
+  Plot rotation: 0 degrees
+
+Sheet 04 (candidate #15)
+  PDF output: C:\Users\bomi\OneDrive\바탕 화면\web-site\dxfTopdf\output\print\test_sheet_04.pdf
+  Window lower-left:  x=-103795.6219, y=-137076.8657
+  Window upper-right: x=-19795.6219, y=-77676.8657
+  Size: 84000.00 x 59400.00
+  Plot rotation: 0 degrees
+
+Sheet 05 (candidate #16)
+  PDF output: C:\Users\bomi\OneDrive\바탕 화면\web-site\dxfTopdf\output\print\test_sheet_05.pdf
+  Window lower-left:  x=-19795.6219, y=-137076.8657
+  Window upper-right: x=64204.3781, y=-77676.8657
+  Size: 84000.00 x 59400.00
+  Plot rotation: 0 degrees
+
+Sheet 06 (candidate #23)
+  PDF output: C:\Users\bomi\OneDrive\바탕 화면\web-site\dxfTopdf\output\print\test_sheet_06.pdf
+  Window lower-left:  x=64204.3781, y=-196476.8657
+  Window upper-right: x=232204.3781, y=-77676.8657
+  Size: 168000.00 x 118800.00
+  Plot rotation: 0 degrees
+
+Sheet 07 (candidate #24)
+  PDF output: C:\Users\bomi\OneDrive\바탕 화면\web-site\dxfTopdf\output\print\test_sheet_07.pdf
+  Window lower-left:  x=232204.3781, y=-196476.8657
+  Window upper-right: x=400204.3781, y=-77676.8657
+  Size: 168000.00 x 118800.00
+  Plot rotation: 0 degrees
+
+Sheet 08 (candidate #17)
+  PDF output: C:\Users\bomi\OneDrive\바탕 화면\web-site\dxfTopdf\output\print\test_sheet_08.pdf
+  Window lower-left:  x=400204.3781, y=-137076.8657
+  Window upper-right: x=484204.3781, y=-77676.8657
+  Size: 84000.00 x 59400.00
+  Plot rotation: 0 degrees
+
+Sheet 09 (candidate #18)
+  PDF output: C:\Users\bomi\OneDrive\바탕 화면\web-site\dxfTopdf\output\print\test_sheet_09.pdf
+  Window lower-left:  x=484204.3781, y=-137076.8657
+  Window upper-right: x=568204.3781, y=-77676.8657
+  Size: 84000.00 x 59400.00
+  Plot rotation: 0 degrees
+
+Sheet 10 (candidate #19)
+  PDF output: C:\Users\bomi\OneDrive\바탕 화면\web-site\dxfTopdf\output\print\test_sheet_10.pdf
+  Window lower-left:  x=568204.3781, y=-137076.8657
+  Window upper-right: x=652204.3781, y=-77676.8657
+  Size: 84000.00 x 59400.00
+  Plot rotation: 0 degrees
+
+Sheet 11 (candidate #20)
+  PDF output: C:\Users\bomi\OneDrive\바탕 화면\web-site\dxfTopdf\output\print\test_sheet_11.pdf
+  Window lower-left:  x=652204.3781, y=-137076.8657
+  Window upper-right: x=736204.3781, y=-77676.8657
+  Size: 84000.00 x 59400.00
+  Plot rotation: 0 degrees
+
+Sheet 12 (candidate #21)
+  PDF output: C:\Users\bomi\OneDrive\바탕 화면\web-site\dxfTopdf\output\print\test_sheet_12.pdf
+  Window lower-left:  x=736204.3781, y=-137076.8657
+  Window upper-right: x=820204.3781, y=-77676.8657
+  Size: 84000.00 x 59400.00
+  Plot rotation: 0 degrees
+
+Sheet 13 (candidate #22)
+  PDF output: C:\Users\bomi\OneDrive\바탕 화면\web-site\dxfTopdf\output\print\test_sheet_13.pdf
+  Window lower-left:  x=820204.3781, y=-137076.8657
+  Window upper-right: x=904204.3781, y=-77676.8657
+  Size: 84000.00 x 59400.00
+  Plot rotation: 0 degrees
+
+Sheet 14 (candidate #1)
+  PDF output: C:\Users\bomi\OneDrive\바탕 화면\web-site\dxfTopdf\output\print\test_sheet_14.pdf
+  Window lower-left:  x=904204.3781, y=-83616.8657
+  Window upper-right: x=912604.3781, y=-77676.8657
+  Size: 8400.00 x 5940.00
+  Plot rotation: 0 degrees
+
+Sheet 15 (candidate #2)
+  PDF output: C:\Users\bomi\OneDrive\바탕 화면\web-site\dxfTopdf\output\print\test_sheet_15.pdf
+  Window lower-left:  x=912604.3781, y=-83616.8657
+  Window upper-right: x=921004.3781, y=-77676.8657
+  Size: 8400.00 x 5940.00
+  Plot rotation: 0 degrees
+
+Sheet 16 (candidate #3)
+  PDF output: C:\Users\bomi\OneDrive\바탕 화면\web-site\dxfTopdf\output\print\test_sheet_16.pdf
+  Window lower-left:  x=921004.3781, y=-83616.8657
+  Window upper-right: x=929404.3781, y=-77676.8657
+  Size: 8400.00 x 5940.00
+  Plot rotation: 0 degrees
+
+Sheet 17 (candidate #4)
+  PDF output: C:\Users\bomi\OneDrive\바탕 화면\web-site\dxfTopdf\output\print\test_sheet_17.pdf
+  Window lower-left:  x=929404.3781, y=-83616.8657
+  Window upper-right: x=937804.3781, y=-77676.8657
+  Size: 8400.00 x 5940.00
+  Plot rotation: 0 degrees
+
+Sheet 18 (candidate #5)
+  PDF output: C:\Users\bomi\OneDrive\바탕 화면\web-site\dxfTopdf\output\print\test_sheet_18.pdf
+  Window lower-left:  x=937804.3781, y=-83616.8657
+  Window upper-right: x=946204.3781, y=-77676.8657
+  Size: 8400.00 x 5940.00
+  Plot rotation: 0 degrees
+
+Sheet 19 (candidate #6)
+  PDF output: C:\Users\bomi\OneDrive\바탕 화면\web-site\dxfTopdf\output\print\test_sheet_19.pdf
+  Window lower-left:  x=946204.3781, y=-83616.8657
+  Window upper-right: x=954604.3781, y=-77676.8657
+  Size: 8400.00 x 5940.00
+  Plot rotation: 0 degrees
+
+Sheet 20 (candidate #7)
+  PDF output: C:\Users\bomi\OneDrive\바탕 화면\web-site\dxfTopdf\output\print\test_sheet_20.pdf
+  Window lower-left:  x=954604.3781, y=-83616.8657
+  Window upper-right: x=963004.3781, y=-77676.8657
+  Size: 8400.00 x 5940.00
+  Plot rotation: 0 degrees
+
+Sheet 21 (candidate #8)
+  PDF output: C:\Users\bomi\OneDrive\바탕 화면\web-site\dxfTopdf\output\print\test_sheet_21.pdf
+  Window lower-left:  x=963004.3781, y=-83616.8657
+  Window upper-right: x=971404.3781, y=-77676.8657
+  Size: 8400.00 x 5940.00
+  Plot rotation: 0 degrees
+
+Sheet 22 (candidate #9)
+  PDF output: C:\Users\bomi\OneDrive\바탕 화면\web-site\dxfTopdf\output\print\test_sheet_22.pdf
+  Window lower-left:  x=971404.3781, y=-83616.8657
+  Window upper-right: x=979804.3781, y=-77676.8657
+  Size: 8400.00 x 5940.00
+  Plot rotation: 0 degrees
+
+Sheet 23 (candidate #10)
+  PDF output: C:\Users\bomi\OneDrive\바탕 화면\web-site\dxfTopdf\output\print\test_sheet_23.pdf
+  Window lower-left:  x=979804.3781, y=-83616.8657
+  Window upper-right: x=988204.3781, y=-77676.8657
+  Size: 8400.00 x 5940.00
+  Plot rotation: 0 degrees
+
+Sheet 24 (candidate #11)
+  PDF output: C:\Users\bomi\OneDrive\바탕 화면\web-site\dxfTopdf\output\print\test_sheet_24.pdf
+  Window lower-left:  x=988204.3781, y=-83616.8657
+  Window upper-right: x=996604.3781, y=-77676.8657
+  Size: 8400.00 x 5940.00
+  Plot rotation: 0 degrees
+
+Sheet 25 (candidate #25)
+  PDF output: C:\Users\bomi\OneDrive\바탕 화면\web-site\dxfTopdf\output\print\test_sheet_25.pdf
+  Window lower-left:  x=680438.9496, y=-568460.3510
+  Window upper-right: x=691406.2046, y=-558833.2773
+  Size: 10967.25 x 9627.07
+  Plot rotation: 0 degrees
+
+Merged PDF (after all sheets): C:\Users\bomi\OneDrive\바탕 화면\web-site\dxfTopdf\output\print\test_all_sheets_A3.pdf

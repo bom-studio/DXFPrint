@@ -1,0 +1,307 @@
+{
+  "source": "C:\\Users\\bomi\\OneDrive\\바탕 화면\\web-site\\dxfTopdf\\samples\\test.dxf",
+  "sheet_count": 25,
+  "move_to_origin": true,
+  "sheets": [
+    {
+      "sheet_no": 23,
+      "bbox": [
+        64204.37805900513,
+        -196476.8656620912,
+        232204.37805900114,
+        -77676.86566209122
+      ],
+      "orientation": "landscape",
+      "entity_count": 7878,
+      "dxf_path": "C:\\Users\\bomi\\OneDrive\\바탕 화면\\web-site\\dxfTopdf\\output_dxf_export\\extracted\\test_sheet_23.dxf"
+    },
+    {
+      "sheet_no": 24,
+      "bbox": [
+        232204.3780590011,
+        -196476.8656620912,
+        400204.3780589971,
+        -77676.86566209122
+      ],
+      "orientation": "landscape",
+      "entity_count": 307,
+      "dxf_path": "C:\\Users\\bomi\\OneDrive\\바탕 화면\\web-site\\dxfTopdf\\output_dxf_export\\extracted\\test_sheet_24.dxf"
+    },
+    {
+      "sheet_no": 16,
+      "bbox": [
+        -19795.62194099285,
+        -137076.8656620912,
+        64204.37805900516,
+        -77676.86566209121
+      ],
+      "orientation": "landscape",
+      "entity_count": 371,
+      "dxf_path": "C:\\Users\\bomi\\OneDrive\\바탕 화면\\web-site\\dxfTopdf\\output_dxf_export\\extracted\\test_sheet_16.dxf"
+    },
+    {
+      "sheet_no": 15,
+      "bbox": [
+        -103795.6219409908,
+        -137076.8656620912,
+        -19795.621940992787,
+        -77676.86566209121
+      ],
+      "orientation": "landscape",
+      "entity_count": 279,
+      "dxf_path": "C:\\Users\\bomi\\OneDrive\\바탕 화면\\web-site\\dxfTopdf\\output_dxf_export\\extracted\\test_sheet_15.dxf"
+    },
+    {
+      "sheet_no": 1,
+      "bbox": [
+        904204.3780589852,
+        -83616.86566209124,
+        912604.378058985,
+        -77676.86566209124
+      ],
+      "orientation": "landscape",
+      "entity_count": 1112,
+      "dxf_path": "C:\\Users\\bomi\\OneDrive\\바탕 화면\\web-site\\dxfTopdf\\output_dxf_export\\extracted\\test_sheet_01.dxf"
+    },
+    {
+      "sheet_no": 12,
+      "bbox": [
+        -355795.6219394037,
+        -137076.8656614952,
+        -271795.62194019626,
+        -77676.86566209124
+      ],
+      "orientation": "landscape",
+      "entity_count": 13,
+      "dxf_path": "C:\\Users\\bomi\\OneDrive\\바탕 화면\\web-site\\dxfTopdf\\output_dxf_export\\extracted\\test_sheet_12.dxf"
+    },
+    {
+      "sheet_no": 13,
+      "bbox": [
+        -271795.6219401963,
+        -137076.8656614952,
+        -187795.62194098887,
+        -77676.86566209124
+      ],
+      "orientation": "landscape",
+      "entity_count": 3,
+      "dxf_path": "C:\\Users\\bomi\\OneDrive\\바탕 화면\\web-site\\dxfTopdf\\output_dxf_export\\extracted\\test_sheet_13.dxf"
+    },
+    {
+      "sheet_no": 14,
+      "bbox": [
+        -187795.6219409888,
+        -137076.8656620912,
+        -103795.62194099081,
+        -77676.86566209121
+      ],
+      "orientation": "landscape",
+      "entity_count": 121,
+      "dxf_path": "C:\\Users\\bomi\\OneDrive\\바탕 화면\\web-site\\dxfTopdf\\output_dxf_export\\extracted\\test_sheet_14.dxf"
+    },
+    {
+      "sheet_no": 2,
+      "bbox": [
+        912604.3780589848,
+        -83616.86566209124,
+        921004.3780589845,
+        -77676.86566209124
+      ],
+      "orientation": "landscape",
+      "entity_count": 1093,
+      "dxf_path": "C:\\Users\\bomi\\OneDrive\\바탕 화면\\web-site\\dxfTopdf\\output_dxf_export\\extracted\\test_sheet_02.dxf"
+    },
+    {
+      "sheet_no": 3,
+      "bbox": [
+        921004.3780589848,
+        -83616.86566209124,
+        929404.3780589845,
+        -77676.86566209124
+      ],
+      "orientation": "landscape",
+      "entity_count": 569,
+      "dxf_path": "C:\\Users\\bomi\\OneDrive\\바탕 화면\\web-site\\dxfTopdf\\output_dxf_export\\extracted\\test_sheet_03.dxf"
+    },
+    {
+      "sheet_no": 4,
+      "bbox": [
+        929404.3780589848,
+        -83616.86566209124,
+        937804.3780589845,
+        -77676.86566209124
+      ],
+      "orientation": "landscape",
+      "entity_count": 1033,
+      "dxf_path": "C:\\Users\\bomi\\OneDrive\\바탕 화면\\web-site\\dxfTopdf\\output_dxf_export\\extracted\\test_sheet_04.dxf"
+    },
+    {
+      "sheet_no": 5,
+      "bbox": [
+        937804.3780589842,
+        -83616.86566209124,
+        946204.378058984,
+        -77676.86566209124
+      ],
+      "orientation": "landscape",
+      "entity_count": 2584,
+      "dxf_path": "C:\\Users\\bomi\\OneDrive\\바탕 화면\\web-site\\dxfTopdf\\output_dxf_export\\extracted\\test_sheet_05.dxf"
+    },
+    {
+      "sheet_no": 6,
+      "bbox": [
+        946204.3780589842,
+        -83616.86566209124,
+        954604.378058984,
+        -77676.86566209124
+      ],
+      "orientation": "landscape",
+      "entity_count": 139,
+      "dxf_path": "C:\\Users\\bomi\\OneDrive\\바탕 화면\\web-site\\dxfTopdf\\output_dxf_export\\extracted\\test_sheet_06.dxf"
+    },
+    {
+      "sheet_no": 7,
+      "bbox": [
+        954604.378058984,
+        -83616.86566209124,
+        963004.3780589837,
+        -77676.86566209124
+      ],
+      "orientation": "landscape",
+      "entity_count": 78,
+      "dxf_path": "C:\\Users\\bomi\\OneDrive\\바탕 화면\\web-site\\dxfTopdf\\output_dxf_export\\extracted\\test_sheet_07.dxf"
+    },
+    {
+      "sheet_no": 8,
+      "bbox": [
+        963004.3780589838,
+        -83616.86566209124,
+        971404.3780589836,
+        -77676.86566209124
+      ],
+      "orientation": "landscape",
+      "entity_count": 582,
+      "dxf_path": "C:\\Users\\bomi\\OneDrive\\바탕 화면\\web-site\\dxfTopdf\\output_dxf_export\\extracted\\test_sheet_08.dxf"
+    },
+    {
+      "sheet_no": 9,
+      "bbox": [
+        971404.3780589838,
+        -83616.86566209124,
+        979804.3780589836,
+        -77676.86566209124
+      ],
+      "orientation": "landscape",
+      "entity_count": 1153,
+      "dxf_path": "C:\\Users\\bomi\\OneDrive\\바탕 화면\\web-site\\dxfTopdf\\output_dxf_export\\extracted\\test_sheet_09.dxf"
+    },
+    {
+      "sheet_no": 10,
+      "bbox": [
+        979804.3780589834,
+        -83616.86566209124,
+        988204.3780589831,
+        -77676.86566209124
+      ],
+      "orientation": "landscape",
+      "entity_count": 1259,
+      "dxf_path": "C:\\Users\\bomi\\OneDrive\\바탕 화면\\web-site\\dxfTopdf\\output_dxf_export\\extracted\\test_sheet_10.dxf"
+    },
+    {
+      "sheet_no": 11,
+      "bbox": [
+        988204.3780589834,
+        -83616.86566209124,
+        996604.3780589831,
+        -77676.86566209124
+      ],
+      "orientation": "landscape",
+      "entity_count": 645,
+      "dxf_path": "C:\\Users\\bomi\\OneDrive\\바탕 화면\\web-site\\dxfTopdf\\output_dxf_export\\extracted\\test_sheet_11.dxf"
+    },
+    {
+      "sheet_no": 22,
+      "bbox": [
+        820204.3780589871,
+        -137076.8656620912,
+        904204.3780589851,
+        -77676.86566209121
+      ],
+      "orientation": "landscape",
+      "entity_count": 153,
+      "dxf_path": "C:\\Users\\bomi\\OneDrive\\바탕 화면\\web-site\\dxfTopdf\\output_dxf_export\\extracted\\test_sheet_22.dxf"
+    },
+    {
+      "sheet_no": 17,
+      "bbox": [
+        400204.3780589971,
+        -137076.8656620912,
+        484204.3780589951,
+        -77676.86566209121
+      ],
+      "orientation": "landscape",
+      "entity_count": 991,
+      "dxf_path": "C:\\Users\\bomi\\OneDrive\\바탕 화면\\web-site\\dxfTopdf\\output_dxf_export\\extracted\\test_sheet_17.dxf"
+    },
+    {
+      "sheet_no": 25,
+      "bbox": [
+        680438.9496077155,
+        -568460.3509565457,
+        691406.2045647558,
+        -558833.2773294646
+      ],
+      "orientation": "landscape",
+      "entity_count": 0,
+      "dxf_path": "C:\\Users\\bomi\\OneDrive\\바탕 화면\\web-site\\dxfTopdf\\output_dxf_export\\extracted\\test_sheet_25.dxf"
+    },
+    {
+      "sheet_no": 18,
+      "bbox": [
+        484204.378058995,
+        -137076.8656620912,
+        568204.378058993,
+        -77676.86566209121
+      ],
+      "orientation": "landscape",
+      "entity_count": 200,
+      "dxf_path": "C:\\Users\\bomi\\OneDrive\\바탕 화면\\web-site\\dxfTopdf\\output_dxf_export\\extracted\\test_sheet_18.dxf"
+    },
+    {
+      "sheet_no": 19,
+      "bbox": [
+        568204.378058993,
+        -137076.8656620912,
+        652204.378058991,
+        -77676.86566209121
+      ],
+      "orientation": "landscape",
+      "entity_count": 292,
+      "dxf_path": "C:\\Users\\bomi\\OneDrive\\바탕 화면\\web-site\\dxfTopdf\\output_dxf_export\\extracted\\test_sheet_19.dxf"
+    },
+    {
+      "sheet_no": 20,
+      "bbox": [
+        652204.378058991,
+        -137076.8656620912,
+        736204.3780589891,
+        -77676.86566209121
+      ],
+      "orientation": "landscape",
+      "entity_count": 275,
+      "dxf_path": "C:\\Users\\bomi\\OneDrive\\바탕 화면\\web-site\\dxfTopdf\\output_dxf_export\\extracted\\test_sheet_20.dxf"
+    },
+    {
+      "sheet_no": 21,
+      "bbox": [
+        736204.3780589891,
+        -137076.8656620912,
+        820204.3780589871,
+        -77676.86566209121
+      ],
+      "orientation": "landscape",
+      "entity_count": 307,
+      "dxf_path": "C:\\Users\\bomi\\OneDrive\\바탕 화면\\web-site\\dxfTopdf\\output_dxf_export\\extracted\\test_sheet_21.dxf"
+    }
+  ]
+}

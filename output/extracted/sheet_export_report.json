@@ -1,0 +1,185 @@
+{
+  "source": "C:\\Users\\bomi\\OneDrive\\바탕 화면\\web-site\\dxfTopdf\\samples\\test.dxf",
+  "sheet_count": 25,
+  "INSERT": 759,
+  "ATTRIB_attached": 0,
+  "ATTRIB_copied": 0,
+  "entities_imported": 21437,
+  "per_sheet": {
+    "1": {
+      "INSERT": 1,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 13,
+      "candidate_id": 12
+    },
+    "2": {
+      "INSERT": 1,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 3,
+      "candidate_id": 13
+    },
+    "3": {
+      "INSERT": 1,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 121,
+      "candidate_id": 14
+    },
+    "4": {
+      "INSERT": 6,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 279,
+      "candidate_id": 15
+    },
+    "5": {
+      "INSERT": 8,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 371,
+      "candidate_id": 16
+    },
+    "6": {
+      "INSERT": 22,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 7878,
+      "candidate_id": 23
+    },
+    "7": {
+      "INSERT": 22,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 307,
+      "candidate_id": 24
+    },
+    "8": {
+      "INSERT": 338,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 991,
+      "candidate_id": 17
+    },
+    "9": {
+      "INSERT": 23,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 200,
+      "candidate_id": 18
+    },
+    "10": {
+      "INSERT": 36,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 292,
+      "candidate_id": 19
+    },
+    "11": {
+      "INSERT": 57,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 275,
+      "candidate_id": 20
+    },
+    "12": {
+      "INSERT": 72,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 307,
+      "candidate_id": 21
+    },
+    "13": {
+      "INSERT": 53,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 153,
+      "candidate_id": 22
+    },
+    "14": {
+      "INSERT": 23,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 1112,
+      "candidate_id": 1
+    },
+    "15": {
+      "INSERT": 23,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 1093,
+      "candidate_id": 2
+    },
+    "16": {
+      "INSERT": 12,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 569,
+      "candidate_id": 3
+    },
+    "17": {
+      "INSERT": 16,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 1033,
+      "candidate_id": 4
+    },
+    "18": {
+      "INSERT": 11,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 2584,
+      "candidate_id": 5
+    },
+    "19": {
+      "INSERT": 1,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 139,
+      "candidate_id": 6
+    },
+    "20": {
+      "INSERT": 3,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 78,
+      "candidate_id": 7
+    },
+    "21": {
+      "INSERT": 1,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 582,
+      "candidate_id": 8
+    },
+    "22": {
+      "INSERT": 7,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 1153,
+      "candidate_id": 9
+    },
+    "23": {
+      "INSERT": 8,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 1259,
+      "candidate_id": 10
+    },
+    "24": {
+      "INSERT": 14,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 645,
+      "candidate_id": 11
+    },
+    "25": {
+      "INSERT": 0,
+      "ATTRIB_attached": 0,
+      "ATTRIB_copied": 0,
+      "entities_imported": 0,
+      "candidate_id": 25
+    }
+  }
+}
